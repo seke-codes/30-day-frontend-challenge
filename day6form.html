@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title> Student form</title>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Student Details</legend>
+
+            <p><label for="name">Name:</label>
+                <input type="text" id="firstname" name="firstname" required placeholder="First name">
+                <input type="text" id="middlename" name="middlename" required placeholder="Middle name">
+                <input type="text" id="lastname" name="lastname" required placeholder="Last name" </p>
+            <p><label for="email"> Email</label>
+                <input type="email" id="email" name="Email" required placeholder="Email">
+            </p>
+            <p><label for="tel"> Phone Number</label>
+                <input type="tel" id="phone" name="Phone" required placeholder="Number" maxlength="11">
+            </p>
+            <p><label for="password"> Password</label>
+                <input type="password" id="password" name="Password" required placeholder="******">
+            </p>
+            <p><label for="DOB">Date of Birth</label>
+                <input type="date" id="DOB" name="DOB" required placeholder="dd/mm/yy">
+            </p>
+            <label>Gender</label><br>
+            <input type="radio" name="gender" value="male"> Male<br>
+            <input type="radio" name="gender" value="female"> Female<br>
+            <input type="radio" name="gender" value="other"> Others <br>
+            </select>
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Course Details</legend>
+            <p> <label for="course">Course Name</label></p>
+            <select id="course" name="Course" required>
+                <option value="Select Course">Select Course</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScipt">JavaScipt</option>
+            </select><br><br>
+
+
+            <label for="duration"> Course Duration</label>
+            <input type="text" id="duration" name="duration" required><br><br>
+
+            <label for="Fees">Course Fees</label>
+            <input type="number" id="fees" name="Fees" required><br><br>
+
+            <label>Interests:</label><br><br>
+            <input type="checkbox" name="interests" value="html">HTML<br>
+            <input type="checkbox" name="interests" value="css">CSS<br>
+            <input type="checkbox" name="interests" value="JavaScipt">JavaScipt<br>
+        </fieldset>
+       <label for="message">Message</label>
+       <textarea id="message" name="message" required placeholder="enter message here............."></textarea><br><br>
+
+     <button type="submit">Register</button>  
+     <button type="reset">Reset</button>
+</body>
+
+</html>
